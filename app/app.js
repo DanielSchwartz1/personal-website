@@ -2,12 +2,8 @@
 // Every feature checks that its elements exist, so it is safe on all pages.
 
 // ---- Latest writing: newest posts from the blog ----------------------------
-// The blog publishes https://blog.schwartzdaniel.com/latest.json on every
-// build. For a local preview on port 4322, read the local blog on 4321.
+// The blog publishes https://blog.schwartzdaniel.com/latest.json on every build.
 function feedUrl(section) {
-    if (window.location.port === '4322') {
-        return window.location.protocol + '//' + window.location.hostname + ':4321/latest.json';
-    }
     return section.dataset.feed;
 }
 
