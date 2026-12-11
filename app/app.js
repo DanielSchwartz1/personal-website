@@ -1,82 +1,83 @@
-// app.js
+// app.js — loaded by index.html and by the legal pages (impressum, dataprivacy).
+// Every feature checks that its elements exist, so it is safe on all pages.
 
-function loadParticles(id, color) {
-    particlesJS(id, {
-        "particles": {
-            "number": { 
-                "value": 150,
-                "density": { "enable": true, "value_area": 800 } 
-            },
-            "color": { "value": color },
-            "shape": { "type": "circle" },
-            "opacity": { 
-                "value": 0.8, 
-                "random": true,
-                "anim": { "enable": true, "speed": 1, "opacity_min": 0.3, "sync": false }
-            },
-            "size": { 
-                "value": 4, 
-                "random": true 
-            },
-            "line_linked": { 
-                "enable": true, 
-                "distance": 120, 
-                "color": color, 
-                "opacity": 0.4, 
-                "width": 1.5 
-            },
-            "move": { 
-                "enable": true, 
-                "speed": 2, 
-                "direction": "none", 
-                "random": true, 
-                "straight": false, 
-                "out_mode": "out" 
-            }
-        },
-        "interactivity": {
-            "events": { 
-                "onhover": { "enable": true, "mode": "grab" }, 
-                "onclick": { "enable": true, "mode": "push" } 
-            }
-        }
+// ---- Latest writing: newest posts from the blog ----------------------------
+// The blog publishes https://blog.schwartzdaniel.com/latest.json on every
+// build. For a local preview on port 4322, read the local blog on 4321.
+function feedUrl(section) {
+    if (window.location.port === '4322') {
+        return window.location.protocol + '//' + window.location.hostname + ':4321/latest.json';
+    }
+    return section.dataset.feed;
+}
+
+function formatDate(iso) {
+    return new Date(iso).toLocaleDateString('en-US', {
+        year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC'
     });
 }
 
-document.addEventListener('DOMContentLoaded', function() {
-    loadParticles('particles-js', '#8e2de2');       // Home
-    loadParticles('particles-experience', '#ff0080'); // Experience
-    loadParticles('particles-skills', '#00d2ff');     // Skills
-    loadParticles('particles-certs', '#ffeb14');      // Certificates 
-    loadParticles('particles-projects', '#39ff14');   // Projects
+function renderPosts(list, posts) {
+    posts.forEach(function (post) {
+        // textContent only: post data is never parsed as HTML.
+        const li = document.createElement('li');
+
+        const time = document.createElement('time');
+        time.dateTime = post.date;
+        time.textContent = formatDate(post.date);
+
+        const body = document.createElement('div');
+        const link = document.createElement('a');
+        link.href = post.url;
+        link.textContent = post.title;
+        const desc = document.createElement('p');
+        desc.textContent = post.description;
+        body.append(link, desc);
+
+        li.append(time, body);
+        list.append(li);
+    });
+}
+
+function loadLatestPosts() {
+    const section = document.getElementById('writing');
+    const list = document.getElementById('latest-posts');
+    if (!section || !list) return;
+
+    fetch(feedUrl(section), { headers: { Accept: 'application/json' } })
+        .then(function (res) {
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            return res.json();
+        })
+        .then(function (data) {
+            const posts = (data.posts || []).filter(function (p) {
+                // Only follow links that point to the blog.
+                return typeof p.url === 'string' && /^https:\/\/blog\.schwartzdaniel\.com\//.test(p.url);
+            });
+            if (posts.length) renderPosts(list, posts);
+        })
+        .catch(function () {
+            // Blog unreachable: the "All posts on the blog" link is still there.
+        });
+}
+
+// ---- Header: shadow after scrolling, highlight the current section --------
+function onScroll() {
+    const header = document.querySelector('.site-header');
+    if (!header) return;
+    header.classList.toggle('scrolled', window.scrollY > 10);
+
+    let current = '';
+    document.querySelectorAll('main section[id]').forEach(function (section) {
+        if (window.scrollY >= section.offsetTop - 150) current = section.id;
+    });
+    document.querySelectorAll('.nav-links a[href^="#"]').forEach(function (a) {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+}
+
+document.addEventListener('DOMContentLoaded', function () {
+    loadLatestPosts();
+    onScroll();
 });
-
-
-
-window.onscroll = function() {
-    const nav = document.querySelector('.navbar');
-    const sections = document.querySelectorAll('section');
-    const navLinks = document.querySelectorAll('.nav-links a');
-
-    if (window.pageYOffset > 50) {
-        nav.classList.add('scrolled');
-    } else {
-        nav.classList.remove('scrolled');
-    }
-
-    let current = "";
-    sections.forEach((section) => {
-        const sectionTop = section.offsetTop;
-        const sectionHeight = section.clientHeight;
-        if (pageYOffset >= sectionTop - 150) {
-            current = section.getAttribute("id");
-        }
-    });
-
-    navLinks.forEach((a) => {
-        a.classList.remove("active");
-        if (a.getAttribute("href").includes(current)) {
-            a.classList.add("active");
-        }
-    });
-};
+window.addEventListener('scroll', onScroll, { passive: true });

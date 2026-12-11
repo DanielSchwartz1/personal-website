@@ -1,1 +1,12 @@
+# Portrait lives in the private Forgejo repo (personal-website-content) and is
+# copied in by the pipeline. The local copy is only for ./preview.sh.
 app/photo.jpg
+
+# Copied in by the pipeline from personal-legal-docs
+app/impressum.html
+app/dataprivacy.html
+app/robots.txt
+
+# macOS / local
+.DS_Store
+.claude/

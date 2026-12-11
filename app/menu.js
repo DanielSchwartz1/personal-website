@@ -1,16 +1,21 @@
-// menu.js
+// menu.js — mobile navigation toggle. Does nothing on pages without a menu.
 const menuBtn = document.getElementById('mobile-menu');
 const navContent = document.getElementById('nav-content');
-const navLinks = document.querySelectorAll('.nav-links a');
 
-menuBtn.addEventListener('click', () => {
-    navContent.classList.toggle('active');
-    menuBtn.classList.toggle('is-active'); 
-});
+if (menuBtn && navContent) {
+    const setOpen = function (open) {
+        navContent.classList.toggle('active', open);
+        menuBtn.classList.toggle('is-active', open);
+        menuBtn.setAttribute('aria-expanded', String(open));
+    };
 
-navLinks.forEach(link => {
-    link.addEventListener('click', () => {
-        navContent.classList.remove('active');
-        menuBtn.classList.remove('is-active'); 
+    menuBtn.addEventListener('click', function () {
+        setOpen(!navContent.classList.contains('active'));
     });
-});
+
+    navContent.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+            setOpen(false);
+        });
+    });
+}

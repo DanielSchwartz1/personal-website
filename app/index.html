@@ -1,310 +1,208 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Daniel Schwartz | Professional Profile</title>
+    <meta name="description" content="Daniel Schwartz – Head of Unit Operations &amp; SRE in Munich. Leading SRE teams for mission-critical banking stability, with a focus on observability, incident management and system reliability.">
+    <link rel="canonical" href="https://schwartzdaniel.com/">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Daniel Schwartz | Professional Profile">
+    <meta property="og:description" content="SRE Manager and IT infrastructure specialist in Munich. Experience, skills, certifications and projects.">
+    <meta property="og:url" content="https://schwartzdaniel.com/">
+    <meta property="og:image" content="https://schwartzdaniel.com/photo.jpg">
+    <meta name="twitter:card" content="summary">
+    <link rel="preload" href="fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Daniel Schwartz",
+        "url": "https://schwartzdaniel.com/",
+        "image": "https://schwartzdaniel.com/photo.jpg",
+        "jobTitle": "Head of Unit Operations & SRE",
+        "address": { "@type": "PostalAddress", "addressLocality": "Munich", "addressCountry": "DE" },
+        "sameAs": [
+            "https://www.linkedin.com/in/danielschwartz1/",
+            "https://www.xing.com/profile/Daniel_Schwartz10/",
+            "https://github.com/DanielSchwartz1",
+            "https://blog.schwartzdaniel.com/",
+            "https://photos.schwartzdaniel.com/"
+        ]
+    }
+    </script>
 </head>
 <body>
 
-    <nav class="navbar">
-    <div class="nav-container">
-        <button class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </button>
+    <!-- Icons (Simple Icons, CC0; LinkedIn/mail/arrow drawn as plain paths) -->
+    <svg class="sprite" aria-hidden="true" focusable="false">
+        <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+        <symbol id="i-xing" viewBox="0 0 24 24"><path d="M18.188 0c-.517 0-.741.325-.927.66 0 0-7.455 13.224-7.702 13.657.015.024 4.919 9.023 4.919 9.023.17.308.436.66.967.66h3.454c.211 0 .375-.078.463-.22.089-.151.089-.346-.009-.536l-4.879-8.916c-.004-.006-.004-.016 0-.022L22.139.756c.095-.191.097-.387.006-.535C22.056.078 21.894 0 21.686 0h-3.498zM3.648 4.74c-.211 0-.385.074-.473.216-.09.149-.078.339.02.531l2.34 4.05c.004.01.004.016 0 .021L1.86 16.051c-.099.188-.093.381 0 .529.085.142.239.234.45.234h3.461c.518 0 .766-.348.945-.667l3.734-6.609-2.378-4.155c-.172-.315-.434-.659-.962-.659H3.648v.016z"/></symbol>
+        <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 5h18v14H3zM3 6l9 7 9-7"/></symbol>
+    </svg>
 
-        <div class="nav-content" id="nav-content">
-            <div class="nav-links">
-                <a href="#home">Home</a>
-                <a href="#experience">Experience</a>
-                <a href="#skills">Skills</a>
-                <a href="#certificates">Certificates</a>
-                <a href="#projects">Projects</a>
-                <a href="https://blog.schwartzdaniel.com" target="_blank">Blog</a>
-            </div>
-            <div class="nav-social">
-                <a href="https://www.linkedin.com/in/danielschwartz1/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="https://www.xing.com/profile/Daniel_Schwartz10/" target="_blank"><i class="fab fa-xing"></i></a>
-                <a href="https://github.com/DanielSchwartz1" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="mailto:1daniel.schwartz1@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
-            </div>
-        </div>
+    <div class="bg-decor" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
     </div>
-</nav>
 
-    <section id="home" class="hero-section">
-    <div id="particles-js"></div>
-    <div class="hero-content">
-        <div class="portrait-container">
-            <img src="photo.jpg" alt="Portrait">
-        </div>
-        <h1>Daniel Schwartz</h1>
-        <p class="subtitle">SRE MANAGER | IT INFRASTRUCTURE SPECIALIST</p>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#home" class="brand">
+                <span class="avatar avatar-sm"><img src="photo.jpg" alt="" width="1024" height="1536"></span>
+                <span>Daniel Schwartz</span>
+            </a>
 
-        <div class="sre-stats">
-            <div class="stat-item"><span>99.99%</span><br>Uptime Target</div>
-            <div class="stat-item"><span>5y+</span><br>Leadership</div>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation" aria-controls="nav-content" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="nav-content" id="nav-content" aria-label="Main">
+                <div class="nav-links">
+                    <a href="#experience">Experience</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#certificates">Certificates</a>
+                    <a href="#projects">Projects</a>
+                    <a href="https://blog.schwartzdaniel.com/" class="ext">Blog</a>
+                </div>
+                <div class="nav-social">
+                    <a href="https://www.linkedin.com/in/danielschwartz1/" aria-label="LinkedIn" rel="me"><svg><use href="#i-linkedin"/></svg></a>
+                    <a href="https://www.xing.com/profile/Daniel_Schwartz10/" aria-label="Xing" rel="me"><svg><use href="#i-xing"/></svg></a>
+                    <a href="https://github.com/DanielSchwartz1" aria-label="GitHub" rel="me"><svg><use href="#i-github"/></svg></a>
+                    <a href="mailto:1daniel.schwartz1@gmail.com" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
+                </div>
+            </nav>
         </div>
-        
-        <div class="pitch-container">
-            <p class="elevator-pitch">
-            Leading SRE teams since 2021 to ensure mission-critical banking stability. 
-                I combine a <strong>collaborative leadership style</strong> with deep technical 
+    </header>
+
+    <main class="page">
+
+        <section id="home" class="hero">
+            <span class="avatar avatar-lg"><img src="photo.jpg" alt="Portrait of Daniel Schwartz" width="1024" height="1536"></span>
+            <div>
+                <h1>Daniel Schwartz</h1>
+                <p class="subtitle">SRE Manager · IT Infrastructure Specialist</p>
+                <p class="stats"><strong>99.99%</strong> uptime target · <strong>5y+</strong> leadership</p>
+            </div>
+            <p class="pitch">
+                Leading SRE teams since 2021 to ensure mission-critical banking stability.
+                I combine a <strong>collaborative leadership style</strong> with deep technical
                 expertise in <strong>observability and system reliability</strong>.
             </p>
-        </div>
+        </section>
 
-        
-</section>
+        <section id="writing" class="section" data-feed="https://blog.schwartzdaniel.com/latest.json">
+            <h2>Latest writing</h2>
+            <ul class="post-list" id="latest-posts"></ul>
+            <p class="more"><a href="https://blog.schwartzdaniel.com/">All posts on the blog →</a></p>
+        </section>
 
-    <section id="experience" class="resume-section particle-section">
-    <div id="particles-experience" class="particle-bg"></div>
-    <div class="container content-overlay">
-        <div class="section-header-container">
-            <h2 class="modern-header">Professional Experience</h2>
-            <div class="header-underline"></div>
-        </div>
-        
-        <div class="modern-timeline"> <div class="timeline-event">
-                <div class="timeline-dot"></div>
-                <div class="timeline-date">March 2026 - Present</div>
-                <div class="timeline-box">
-                    <h3>Head of Unit Operations & SRE</h3>
-                    <p class="location">Value Transformation Services | Munich</p>
-                    <ul class="experience-list">
+        <section id="experience" class="section">
+            <h2>Professional Experience</h2>
+
+            <ol class="timeline">
+                <li>
+                    <p class="when">March 2026 – Present</p>
+                    <h3>Head of Unit Operations &amp; SRE</h3>
+                    <p class="where">Value Transformation Services · Munich</p>
+                    <ul>
                         <li>Leading a unit of ~100 engineers across 4 groups, covering SRE and 24/7 operations.</li>
                         <li>Responsible for SRE engineering and operations, including Infrastructure and Network Operations Centers (IOC/NOC).</li>
                         <li>Driving incident management end-to-end — from major incidents to root cause analysis and learning-focused postmortems.</li>
                         <li>Building a strong team culture with a focus on ownership, collaboration, and continuous improvement.</li>
                     </ul>
-                    <h3>Additional Role: Lead – Agentic AI Center of Competence</h3>
-                    <ul class="experience-list">
+                    <h4>Additional Role: Lead – Agentic AI Center of Competence</h4>
+                    <ul>
                         <li>Leading a cross-functional virtual team acting as the go-to hub for Agentic AI expertise and best practices.</li>
                         <li>Shaping how we approach Agentic AI across the organization, including standards, frameworks, and governance.</li>
                     </ul>
-                </div>
-            </div>
-
-        <div class="modern-timeline"> <div class="timeline-event">
-                <div class="timeline-dot"></div>
-                <div class="timeline-date">Jan 2021 - Feb 2026</div>
-                <div class="timeline-box">
+                </li>
+                <li>
+                    <p class="when">Jan 2021 – Feb 2026</p>
                     <h3>Head of Unit Site Reliability Engineering</h3>
-                    <p class="location">Value Transformation Services | Munich</p>
-                    <ul class="experience-list">
+                    <p class="where">Value Transformation Services · Munich</p>
+                    <ul>
                         <li>Led a unit of 50 employees across Italy, Austria, and Germany.</li>
                         <li>Build and sustain a scalable, high-performance infrastructure by applying SRE principles to improve system reliability and reduce operational issues.</li>
                         <li>Acted as the first point of contact for critical situations and major incidents.</li>
                         <li>Focused on automation to reduce manual tasks and deliver improvements that optimize operations and strengthen IT resilience.</li>
                     </ul>
-                </div>
-            </div>
-
-            <div class="timeline-event">
-                <div class="timeline-dot"></div>
-                <div class="timeline-date">Sep 2013 - Dec 2020</div>
-                <div class="timeline-box">
+                </li>
+                <li>
+                    <p class="when">Sep 2013 – Dec 2020</p>
                     <h3>Technical Team Leader Site Reliability Engineering</h3>
-                    <p class="location">Value Transformation Services | Munich</p>
-                    <ul class="experience-list">
+                    <p class="where">Value Transformation Services · Munich</p>
+                    <ul>
                         <li>Led and managed technical projects and teams</li>
                         <li>Acted as Critical Situation Manager, leading troubleshooting and debugging of complex runtime problems in the on-call service.</li>
                         <li>Drove continuous improvements to applications and IT infrastructure.</li>
                     </ul>
-                </div>
-            </div>
+                </li>
+            </ol>
 
-        </div>
-        <div class="experience-footer">
-    <p>Seeking a more detailed history?</p>
-    <a href="https://www.linkedin.com/in/danielschwartz1/" target="_blank" class="linkedin-btn">
-        <i class="fab fa-linkedin"></i> View Full Journey on LinkedIn
-    </a>
-</div>
-    </div>
-</section>
+            <p class="more">Seeking a more detailed history? <a href="https://www.linkedin.com/in/danielschwartz1/">View the full journey on LinkedIn →</a></p>
+        </section>
 
-    <section id="skills" class="resume-section particle-section" data-color="#00d2ff">
-    <div id="particles-skills" class="particle-bg"></div>
-    <div class="container content-overlay">
-        <div class="section-header-container">
-            <h2 class="modern-header">Technical Skills</h2>
-            <div class="header-underline"></div>
-        </div>
-        
-        <div class="skills-wrapper">
-            <div class="skill-group">
-                <h4>Expertise</h4>
-                <div class="skills-grid">
-                    <div class="skill-tag"><i class="fab fa-docker"></i> Docker | Podman</div>
-                    <div class="skill-tag"><i class="fa-solid fa-magnifying-glass"></i> Splunk</div>
-                    <div class="skill-tag"><i class="fa-brands fa-redhat"></i> Linux</div>
-                    <div class="skill-tag"><i class="fa-solid fa-network-wired"></i> Wireshark</div>
-                    <div class="skill-tag"><i class="fa-brands fa-java"></i> JVM troubleshooting</div>
-                </div>
-            </div>
-            
-            <div class="skill-group">
-                <h4>Experience</h4>
-                <div class="skills-grid">
-                    <div class="skill-tag"><i class="fa-brands fa-google"></i> Google Cloud</div>
-                    <div class="skill-tag"><i class="fab fa-python"></i> Python</div>
-                    <div class="skill-tag"><i class="fa-brands fa-git"></i> Git</div>
-                    <div class="skill-tag"><i class="fas fa-dharmachakra"></i> Kubernetes</div>
-                    <div class="skill-tag"><i class="fa-brands fa-redhat"></i> Openshift</div>
-                    <div class="skill-tag"><i class="fa-brands fa-redhat"></i> Ansible</div>
-                    <div class="skill-tag"><i class="fa-solid fa-display"></i> OpenTelemetry</div>
-                    <div class="skill-tag"><i class="fa-solid fa-display"></i> Prometheus</div>
-                    <div class="skill-tag"><i class="fa-solid fa-display"></i> Grafana</div>
-                    <div class="skill-tag"><i class="fas fa-microchip"></i> Agentic AI</div>
-                </div>
-            </div>
+        <section id="skills" class="section">
+            <h2>Technical Skills</h2>
+            <dl class="skills">
+                <dt>Expertise</dt>
+                <dd>Docker | Podman · Splunk · Linux · Wireshark · JVM troubleshooting</dd>
+                <dt>Experience</dt>
+                <dd>Google Cloud · Python · Git · Kubernetes · Openshift · Ansible · OpenTelemetry · Prometheus · Grafana · Agentic AI</dd>
+                <dt>Learning</dt>
+                <dd>Github Actions · ArgoCD · AI Engineering</dd>
+            </dl>
+        </section>
 
-            <div class="skill-group">
-                <h4>Learning</h4>
-                <div class="skills-grid">
-                    <div class="skill-tag"><i class="fa-solid fa-infinity"></i> Github Actions</div>
-                    <div class="skill-tag"><i class="fa-solid fa-infinity"></i> ArgoCD</div>
-                    <div class="skill-tag"><i class="fas fa-microchip"></i>AI Engineering</div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+        <section id="certificates" class="section">
+            <h2>Certifications</h2>
+            <ul class="certs">
+                <li><span class="year">2025</span><span><strong>Professional DevOps Engineer</strong> · Google Cloud</span><span class="level">Professional</span></li>
+                <li><span class="year">2024</span><span><strong>Associate Cloud Engineer</strong> · Google Cloud</span><span class="level">Associate</span></li>
+                <li><span class="year">2022</span><span><strong>Cloud Digital Leader</strong> · Google Cloud</span><span class="level">Foundational</span></li>
+                <li><span class="year">2018</span><span><strong>System Administrator Linux 7</strong> · Red Hat</span><span class="level">Foundational</span></li>
+                <li><span class="year">2011</span><span><strong>ITIL Foundation v3</strong></span><span class="level">Foundational</span></li>
+            </ul>
+        </section>
 
-    <section id="certificates" class="resume-section particle-section">
-    <div id="particles-certs" class="particle-bg"></div>
-    <div class="container content-overlay">
-        <div class="section-header-container">
-            <h2 class="modern-header">Certifications</h2>
-            <div class="header-underline"></div>
-        </div>
-        
-        <div class="cert-grid">
-            
-            <div class="cert-card">
-                <i class="fab fa-google"></i>
-                <h3>Professional DevOps Engineer</h3>
-                <p class="cert-date">Issued: 2025</p>
-                <span class="badge">Professional</span>
-            </div>
+        <section id="projects" class="section">
+            <h2>Projects</h2>
 
-            <div class="cert-card">
-                <i class="fab fa-google"></i>
-                <h3>Associate Cloud Engineer</h3>
-                <p class="cert-date">Issued: 2024</p>
-                <span class="badge">Associate</span>
-            </div>
-
-            <div class="cert-card">
-                <i class="fab fa-google"></i>
-                <h3>Cloud Digital Leader</h3>
-                <p class="cert-date">Issued: 2022</p>
-                <span class="badge">Foundational</span>
-            </div>
-
-            <div class="cert-card">
-                <i class="fa-brands fa-redhat"></i>
-                <h3>System Administrator Linux 7</h3>
-                <p class="cert-date">Issued: 2018</p>
-                <span class="badge">Foundational</span>
-            </div>
-
-            <div class="cert-card">
-                <i class="fa-solid fa-indent"></i>
-                <h3>ITIL Foundation v3</h3>
-                <p class="cert-date">Issued: 2011</p>
-                <span class="badge">Foundational</span>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-    <section id="projects" class="resume-section particle-section">
-    <div id="particles-projects" class="particle-bg"></div>
-    <div class="container content-overlay">
-        <div class="section-header-container">
-            <h2 class="modern-header">Projects</h2>
-            <div class="header-underline"></div>
-        </div>
-        
-        <div class="projects-grid">
-            <div class="project-card splunk-themed">
-                <div class="project-badge">Splunkbase Published</div>
-                <div class="project-icon splunk-icon">
-                    <i class="fas fa-network-wired"></i>
-                </div>
-                <h3>PCAP Analyzer for Splunk </h3>
+            <article class="project">
+                <p class="when">Published 2015 · Splunkbase</p>
+                <h3>PCAP Analyzer for Splunk</h3>
                 <p>A Splunk application designed to parse, and visualize Wireshark PCAP files for deep packet inspection and network security auditing.</p>
-                <p>Published 2015</p>
-                <div class="project-tags">
-                    <span>Splunk SPL</span> 
-                    <span>Python</span> 
-                    <span>PCAP / Wireshark</span>
-                    <span>Data Viz</span>
-                </div>
-                <div class="project-links">
-                    <a href="https://splunkbase.splunk.com/app/2748" target="_blank" class="project-link main">
-                        <i class="fas fa-external-link-alt"></i> View on Splunkbase
-                    </a>
-                </div>
-            </div>
+                <p class="tags">Splunk SPL · Python · PCAP / Wireshark · Data Viz</p>
+                <p><a href="https://splunkbase.splunk.com/app/2748">View on Splunkbase →</a></p>
+            </article>
 
-            <div class="project-card cee-themed">
-                <div class="project-badge">Finished</div>
-                <div class="project-icon cee-icon">
-                    <i class="fa-solid fa-building-columns"></i>
-                </div>
-                <h3>CEE2020 New Banking Infrastructure - Technical Leader</h3>
+            <article class="project">
+                <p class="when">2015 – 2020 · Finished</p>
+                <h3>CEE2020 New Banking Infrastructure – Technical Leader</h3>
                 <p>UniCredit has launched a special program, "CEE 2020" which aims at new ways to generate growth and value creation and to develop a future-proof customer business.</p>
-                <p>2015-2020</p>
-                <div class="project-tags">
-                    <span>Architecture</span> 
-                    <span>Java</span> 
-                    <span>Troublshooting</span>
-                    <span>Project Organization</span>
-                </div>
-                <div class="project-links">
-                    <a href="https://www.unicreditgroup.eu/en/press-media/press-releases/2015/rapporto-2015-sul-settore-bancario-cee.html?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_treasury%3BtJE5TPvaRymqKKNxVgKcTg%3D%3D" target="_blank" class="project-link main">
-                        <i class="fas fa-external-link-alt"></i> UniCredit Press Release
-                    </a>
-                </div>
-            </div>
-        </div>
-        <div class="experience-footer">
-    <p>Seeking more projects?</p>
-    <a href="https://www.linkedin.com/in/danielschwartz1/" target="_blank" class="linkedin-btn">
-        <i class="fab fa-linkedin"></i> View Full Journey on LinkedIn
-    </a>
-</div>
-    </div>
-</section>
+                <p class="tags">Architecture · Java · Troubleshooting · Project Organization</p>
+                <p><a href="https://www.unicreditgroup.eu/en/press-media/press-releases/2015/rapporto-2015-sul-settore-bancario-cee.html">UniCredit press release →</a></p>
+            </article>
 
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+            <p class="more">Seeking more projects? <a href="https://www.linkedin.com/in/danielschwartz1/">View the full journey on LinkedIn →</a></p>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <span>&copy; 2026 Daniel Schwartz</span>
+        <span>Hosted on K3s · Managed with ArgoCD · <a href="https://github.com/DanielSchwartz1/personal-website">View infrastructure code</a></span>
+        <a href="impressum.html">Impressum</a>
+        <a href="dataprivacy.html">Data Privacy</a>
+    </footer>
+
     <script src="app.js"></script>
     <script src="menu.js"></script>
 </body>
-<footer class="footer">
-    <div class="footer-container">
-        <div class="footer-info">
-            <p>&copy; 2026 Daniel Schwartz</p>
-            <p class="tech-stack">
-                Hosted on K3s | Managed with ArgoCD | 
-                <a href="https://github.com/DanielSchwartz1/personal-website" target="_blank" class="repo-link">
-                    <i class="fab fa-github"></i> View Infrastructure Code
-                </a>
-            </p>
-        </div>
-        <div class="footer-links">
-            <a href="impressum.html">Impressum</a>
-            <a href="dataprivacy.html">Data Privacy</a>
-        </div>
-    </div>
-</footer>
 </html>
