@@ -21,3 +21,14 @@ probes:
     path: /
     initialDelaySeconds: 5
     periodSeconds: 60
+
+networkPolicy:
+  # Allow traffic only from the ingress controller pods; block all
+  # outgoing traffic. Set enabled: false to remove the policy.
+  enabled: true
+  # Namespace the ingress-nginx controller runs in
+  ingressNamespace: default
+  # Labels of the controller pods (check: kubectl get pods --show-labels)
+  ingressPodLabels:
+    app.kubernetes.io/name: ingress-nginx
+    app.kubernetes.io/component: controller

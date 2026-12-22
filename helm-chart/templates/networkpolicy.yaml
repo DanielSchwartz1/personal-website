@@ -1,0 +1,30 @@
+{{- if .Values.networkPolicy.enabled }}
+# Only the ingress controller may reach the pod, and only on the container
+# port. The site is static and never connects out, so all outgoing traffic
+# is blocked (Egress is listed with no rules).
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: {{ .Values.fullname }}
+  namespace: portfolio-prod
+spec:
+  podSelector:
+    matchLabels:
+      app: portfolio
+  policyTypes:
+    - Ingress
+    - Egress
+  ingress:
+    - from:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: {{ .Values.networkPolicy.ingressNamespace | quote }}
+          # Same list item as the namespace, so both must match: only the
+          # controller pods in that namespace, not everything else in it.
+          podSelector:
+            matchLabels:
+              {{- toYaml .Values.networkPolicy.ingressPodLabels | nindent 14 }}
+      ports:
+        - protocol: TCP
+          port: 8080
+{{- end }}
